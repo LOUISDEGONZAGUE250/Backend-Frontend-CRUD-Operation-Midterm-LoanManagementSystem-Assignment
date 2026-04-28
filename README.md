@@ -1,206 +1,89 @@
-# Loan Management Full Stack System
-
-This is a comprehensive Loan Management System built with **Spring Boot** (Backend) and **React** (Frontend).
-
-## Features
-- **User Management**: Authentication, Roles, and Profiles.
-- **Financial Module**: Loans, Loan Types, and Payment Tracking.
-- **Infrastructure**: Location Management and Asset Tracking.
-- **Relational Integrity**: Fully synchronized logic between all entities.
-
-## Tech Stack
-- **Backend**: Java 17, Spring Boot, PostgreSQL.
-- **Frontend**: React, Axios, Lucide-React.
-- **UI Structure**: Clean, Royal Blue professional theme based on Midterm requirements.
-
-## Deployment
-1. Start the Backend on Port 8082.
-2. Start the Frontend on Port 3000.
-
-- System Update Log: Part 1
-
-- System Update Log: Part 2
-
-- System Update Log: Part 3
-
-- System Update Log: Part 4
-
-- System Update Log: Part 5
-
-- System Update Log: Part 6
-
-- System Update Log: Part 7
-
-- System Update Log: Part 8
-
-- System Update Log: Part 9
-
-- System Update Log: Part 10
-
-- System Update Log: Part 11
-
-- System Update Log: Part 12
-
-- System Update Log: Part 13
-
-- System Update Log: Part 14
-
-- System Update Log: Part 15
-
-- System Update Log: Part 16
-
-- System Update Log: Part 17
-
-- System Update Log: Part 18
-
-- System Update Log: Part 19
-
-- System Update Log: Part 20
-
-- System Update Log: Part 21
-
-- System Update Log: Part 22
-
-- System Update Log: Part 23
-
-- System Update Log: Part 24
-
-- System Update Log: Part 25
-
-- System Update Log: Part 26
-
-- System Update Log: Part 27
-
-- System Update Log: Part 28
-
-- System Update Log: Part 29
-
-- System Update Log: Part 30
-
-- System Update Log: Part 31
-
-- System Update Log: Part 32
-
-- System Update Log: Part 33
-
-- System Update Log: Part 34
-
-- System Update Log: Part 35
-
-- System Update Log: Part 36
-
-- System Update Log: Part 37
-
-- System Update Log: Part 38
-
-- System Update Log: Part 39
-
-- System Update Log: Part 40
-
-- System Update Log: Part 41
-
-- System Update Log: Part 42
-
-- System Update Log: Part 43
-
-- System Update Log: Part 44
-
-- System Update Log: Part 45
-
-- System Update Log: Part 46
-
-- System Update Log: Part 47
-
-- System Update Log: Part 48
-
-- System Update Log: Part 49
-
-- System Update Log: Part 50
-
-- System Update Log: Part 51
-
-- System Update Log: Part 52
-
-- System Update Log: Part 53
-
-- System Update Log: Part 54
-
-- System Update Log: Part 55
-
-- System Update Log: Part 56
-
-- System Update Log: Part 57
-
-- System Update Log: Part 58
-
-- System Update Log: Part 59
-
-- System Update Log: Part 60
-
-- System Update Log: Part 61
-
-- System Update Log: Part 62
-
-- System Update Log: Part 63
-
-- System Update Log: Part 64
-
-- System Update Log: Part 65
-
-- System Update Log: Part 66
-
-- System Update Log: Part 67
-
-- System Update Log: Part 74
-
-- System Update Log: Part 75
-
-- System Update Log: Part 76
-
-- System Update Log: Part 77
-
-- System Update Log: Part 78
-
-- System Update Log: Part 79
-
-- System Update Log: Part 80
-
-- System Update Log: Part 81
-
-- System Update Log: Part 82
-
-- System Update Log: Part 83
-
-- System Update Log: Part 84
-
-- System Update Log: Part 85
-
-- System Update Log: Part 86
-
-- System Update Log: Part 87
-
-- System Update Log: Part 88
-
-- System Update Log: Part 89
-
-- System Update Log: Part 90
-
-- System Update Log: Part 91
-
-- System Update Log: Part 92
-
-- System Update Log: Part 93
-
-- System Update Log: Part 94
-
-- System Update Log: Part 95
-
-- System Update Log: Part 96
-
-- System Update Log: Part 97
-
-- System Update Log: Part 98
-
-- System Update Log: Part 99
-
-- System Update Log: Part 100
+# 🏦 Loan Management Full-Stack System
+
+A professional, comprehensive, and modular **Loan Management System** built for the Midterm Practical Assignment. This application provides a complete solution for managing loans, users, assets, and geographical infrastructure through a synchronized Spring Boot backend and React frontend.
+
+---
+
+## 🌟 Key Features
+
+### 1. 📂 Core Management Modules
+- **Location Infrastructure**: Manage hierarchical geographical branches (Province, District, Branch) with unique codes.
+- **User Management**: Full-featured user system with roles (Admin, Manager, Borrower) and detailed user profiles.
+- **Loan Portfolio**: Track loan applications, interest rates, term months, and approval statuses.
+- **Financial Tracking**: Manage Loan Types (custom interest rates) and Payment logs for specific loans.
+- **Asset Management**: Track physical assets, serial numbers, acquisition dates, and ownership tags.
+- **Guarantor System**: Register and link guarantors to loan applications for security.
+
+### 2. 🎨 User Experience (UI/UX)
+- **Royal Blue Design System**: A clean, professional aesthetic based on enterprise standards.
+- **Striped Data Tables**: High-readability tables with "Update", "Delete", and "View" functionality.
+- **Responsive Layout**: A top-navigation architecture optimized for desktop administration.
+- **Real-time Feedback**: Dynamic error handling and success notifications during CRUD operations.
+
+---
+
+## 🏗️ Technical Architecture
+
+### **Backend: Spring Boot (Java)**
+- **Framework**: Spring Boot 3.x
+- **Persistence**: Spring Data JPA with PostgreSQL
+- **Logic**: Modular Controller-Service-Repository pattern.
+- **Port**: `8082`
+- **Key Entities**: `User`, `Location`, `Loan`, `Payment`, `Asset`, `Guarantor`, `Tag`, `LoanTyper`.
+
+### **Frontend: React.js**
+- **Library**: React 18
+- **Styling**: Vanilla CSS with a custom "Royal Blue" design system.
+- **API Communication**: Axios (interceptors configured for local backend).
+- **Icons**: Lucide-React
+- **Port**: `3000`
+
+---
+
+## 🚀 Getting Started
+
+### Prerequisites
+- **Java 17+**
+- **Node.js 16+**
+- **PostgreSQL** (Active database: `loan_db`)
+
+### 1. Backend Setup
+```bash
+cd LoanManagementSystem
+# Update application.properties with your DB credentials
+mvn spring-boot:run
+```
+
+### 2. Frontend Setup
+```bash
+cd loan-management-system
+npm install
+npm start
+```
+
+---
+
+## 📊 Database Relationship Logic
+The system implements complex relational mappings to ensure data integrity:
+- **One-to-One**: `User` ↔ `UserProfile`
+- **One-to-Many**: `Location` ↔ `User`, `User` ↔ `Loan`, `Loan` ↔ `Payment`
+- **Many-to-Many**: `Asset` ↔ `Tag`
+
+---
+
+## 📑 API Endpoints Overview
+
+| Module | Endpoint | Methods |
+| :--- | :--- | :--- |
+| **Locations** | `/api/locations` | GET, POST, PUT, DELETE |
+| **Users** | `/api/users` | GET, POST, PUT, DELETE, LOGIN |
+| **Loans** | `/api/loans` | GET, POST, PUT, DELETE |
+| **Assets** | `/api/assets` | GET, POST, PUT, DELETE |
+| **Payments** | `/api/payments` | GET, POST, PUT, DELETE |
+
+---
+
+## 📜 Credits
+Developed as part of the **Midterm Assignment 2026**.
+**Author**: [LOUIS DE GONZAGUE](https://github.com/LOUISDEGONZAGUE250)
+**Version**: 1.0.4 - Full System Release

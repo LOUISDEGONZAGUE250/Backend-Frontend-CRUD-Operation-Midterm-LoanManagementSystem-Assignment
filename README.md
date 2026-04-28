@@ -194,3 +194,5 @@ This is a comprehensive Loan Management System built with **Spring Boot** (Backe
 - System Update Log: Part 94
 
 - System Update Log: Part 95
+
+- System Update Log: Part 96

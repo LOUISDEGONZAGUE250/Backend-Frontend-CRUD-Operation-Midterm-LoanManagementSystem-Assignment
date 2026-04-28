@@ -18,3 +18,5 @@ This is a comprehensive Loan Management System built with **Spring Boot** (Backe
 2. Start the Frontend on Port 3000.
 
 - System Update Log: Part 1
+
+- System Update Log: Part 2

@@ -1,0 +1,18 @@
+# Loan Management Full Stack System
+
+This is a comprehensive Loan Management System built with **Spring Boot** (Backend) and **React** (Frontend).
+
+## Features
+- **User Management**: Authentication, Roles, and Profiles.
+- **Financial Module**: Loans, Loan Types, and Payment Tracking.
+- **Infrastructure**: Location Management and Asset Tracking.
+- **Relational Integrity**: Fully synchronized logic between all entities.
+
+## Tech Stack
+- **Backend**: Java 17, Spring Boot, PostgreSQL.
+- **Frontend**: React, Axios, Lucide-React.
+- **UI Structure**: Clean, Royal Blue professional theme based on Midterm requirements.
+
+## Deployment
+1. Start the Backend on Port 8082.
+2. Start the Frontend on Port 3000.
